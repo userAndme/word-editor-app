@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode user and workspace state
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode build output and caches
+**/DerivedData/
+**/DerivedDataLocal/
+**/build/
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager local state
+**/.build/
+**/.swiftpm/
+
+# CocoaPods generated dependencies
+**/Pods/
+
+# Editor and local machine files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local reference projects and imported examples
+案例/
